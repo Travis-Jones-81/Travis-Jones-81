@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm Travis-Jones-81
 
-<!--
-**Travis-Jones-81/Travis-Jones-81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · Building CLI tools
 
-Here are some ideas to get you started:
+Computer science student | Scala. Always shipping something. Into violin. Learning Hebrew.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Away from the keyboard:** Into reading papers and philosophy. Usually outside when the weather cooperates.
+
+**What I'm up to:** Building a home lab setup; Exploring APIs; Learning Swift and Kotlin.
+
+**Tech I use:** `Python` · `TypeScript, React & Node.js` · `Python & SQL` · `Haskell` · `Scala` · `Python & Django` · `TypeScript & Next.js`
+
+**Who am I:** Platform engineer · Go.
+
+**Spoken languages:** Learning Serbian
